@@ -1,0 +1,25 @@
+body {
+  background-color: black;
+  color: white;
+  text-align: center;
+  font-family: "Courier New", Courier, monospace;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+#btn {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 50px;
+  width: fit-content;
+  padding: 10px 30px;
+}
+
+#counter {
+  font-size: 64px;
+  margin: 0;
+}
